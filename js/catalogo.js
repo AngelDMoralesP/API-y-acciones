@@ -69,7 +69,7 @@ boton.addEventListener("click", () => {
 // funcion para cerrar sesion 
 function cerraSesion(){
     sessionStorage.removeItem('sesionActiva');
-    window.location.href="login.html"
+    window.location.href="index.html"
 } 
 
 //funcion para cada accion de roles
@@ -79,7 +79,7 @@ function accionDinamica(producto) {
     const sesion = JSON.parse(sessionStorage.getItem("sesionActiva"));
 
     if (!sesion) {
-        window.location.href = "login.html";
+        window.location.href = "index.html";
         return;
     }
 
